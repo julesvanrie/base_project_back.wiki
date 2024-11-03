@@ -3,7 +3,7 @@
 This is the back-end part of a generic boilerplate for basic ML/DL projects.
 It has the basic functionality for doing one-off predictions based on simple inputs (i.e. not on images for example, or large numbers of inputs).
 
-It contains nothing more than all the configuraton files for the project. No actual code.
+It contains nothing more than all the configuration files for the project. No actual code.
 
 ## What's being used:
 - FastAPI serving the back end
