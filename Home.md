@@ -6,7 +6,6 @@ It has the basic functionality for doing one-off predictions based on simple inp
 It contains nothing more than all the configuraton files for the project. No actual code.
 
 ## What's being used:
-- Streamlit for the front end
 - FastAPI serving the back end
 - Model storage on GCS / MLFlow (python functions to be written)
 - Everything to deploy with Docker
@@ -44,6 +43,8 @@ Create a new virtual environment, and install all packages:
 2. `pyenv local <your-project-name>`
 3. `pip install -r requirements.txt`
 4. `pip install -r requirements_dev.txt`
+
+When finished, run `make test_structure`, and check any errors or warnings.
 
 
 ## Using make shortcuts:
