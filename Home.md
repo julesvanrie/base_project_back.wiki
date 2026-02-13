@@ -1,3 +1,7 @@
+> 🚧 Deprecation warning
+>
+> This basic structure was originally written for Python 3.8 to 3.10. It is not guaranteed to work with more recent versions of Python, especially 3.12+. The editable install is most likely to fail.
+
 # Basic package setup for students to use
 
 This is the back-end part of a generic boilerplate for basic ML/DL projects.
